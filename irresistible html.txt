@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irresistible Creation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <p>Welcome to our store</p>
+            <nav>
+                <a href="#">Log in</a>
+                <a href="#">Cart</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>“Handmade Creations That Inspire Joy”</h1>
+        <p>Faith-rooted gifts, blanks, and accessories for every season</p>
+        <div class="hero-buttons">
+            <a class="btn" href="#">Shop All Collections</a>
+            <a class="btn secondary" href="#">Shop Our Favorites</a>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/product1.jpg" alt="She Who Kneels Before God">
+                <h3>“She Who Kneels Before God” Gift Set</h3>
+                <p>$50.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product2.jpg" alt="Orange Mom Shirt">
+                <h3>Orange Mom - Medium</h3>
+                <p>$10.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product3.jpg" alt="Tiger Epoxy Tumbler">
+                <h3>Tiger Epoxy Tumbler 20oz</h3>
+                <p>$45.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product4.jpg" alt="Ocean Breeze Tumbler">
+                <h3>Ocean Breeze Beach Tumbler</h3>
+                <p>$55.00</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
